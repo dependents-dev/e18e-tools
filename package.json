@@ -22,7 +22,7 @@
     "esbuild": "0.28.2",
     "sharp": "0.35.6",
     "unstorage": "2.0.0-beta.0",
-    "vite": "8.4.4"
+    "vite": "8.4.5"
   },
   "dependencies": {
     "astro": "7.4.7"
