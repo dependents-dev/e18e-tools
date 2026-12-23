@@ -25,7 +25,7 @@
     "vite": "8.4.5"
   },
   "dependencies": {
-    "astro": "7.4.7"
+    "astro": "7.5.3"
   },
   "devDependencies": {
     "@biomejs/biome": "2.6.11",
